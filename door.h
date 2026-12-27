@@ -4,7 +4,7 @@
  * Description: Door status on PA4 (other switch wire to GND).
  *              A GPIO edge interrupt tells us the moment the door moves;
  *              the main loop confirms the level after 50 ms (debounce).
- * Author: Ahmedhh
+ * Author: Omar Ayman
  * Date: December 3, 2026
  ******************************************************************************/
 

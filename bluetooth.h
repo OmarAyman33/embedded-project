@@ -2,7 +2,7 @@
  * File: bluetooth.h
  * Module: Bluetooth HAL (HC-05 on UART1)
  * Description: Sends and receives newline-terminated text lines
- * Author: Ahmedhh
+ * Author: Omar Ayman
  * Date: December 2, 2026
  ******************************************************************************/
 

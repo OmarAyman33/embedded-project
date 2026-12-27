@@ -5,7 +5,7 @@
  *              Receive is INTERRUPT driven: every received byte is stored
  *              by UART1_Handler in a ring buffer, so no byte is ever lost
  *              while the main loop is busy.
- * Author: Ahmedhh
+ * Author: Omar Ayman
  * Date: December 3, 2026
  *
  * Configuration:

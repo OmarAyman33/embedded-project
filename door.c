@@ -2,7 +2,7 @@
  * File: door.c
  * Module: Door HAL (Magnetic reed switch)
  * Description: Edge interrupt on PA4 + 50 ms debounce in the main loop.
- * Author: Ahmedhh
+ * Author: Omar Ayman
  * Date: December 3, 2026
  ******************************************************************************/
 

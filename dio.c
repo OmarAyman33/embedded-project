@@ -3,7 +3,7 @@
  * File: dio.c
  * Module: DIO (Digital Input/Output)
  * Description: Source file for TM4C123GH6PM GPIO Driver
- * Author: Ahmedhh
+ * Author: Omar Ayman
  * Date: November 22, 2025
  ******************************************************************************/
 

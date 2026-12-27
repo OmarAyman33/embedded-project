@@ -2,7 +2,7 @@
  * File: protocol.c
  * Module: Protocol (App <-> Board text messages)
  * Description: Turns one received text line into a Command.
- * Author: Ahmedhh
+ * Author: Omar Ayman
  * Date: December 2, 2026
  ******************************************************************************/
 
